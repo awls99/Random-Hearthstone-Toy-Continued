@@ -38,6 +38,7 @@ AllHearthToyIndex.Locales.enUS = {
 	[281136] = { spellId = 1310234, name = "Hiveborne Hearthstone"},
 	[281615] = { spellId = 1311934, name = "Shadeweaver's Hearthstone"},
 	[265100] = { spellId = 1273401, name = "Corewarden's Hearthstone"},
+	[288912] = { spellId = 1310840, name = "Wood-Cursed Hearthstone"},
 
 	-- got a bug report that this HS gets stuck if character os not Draenei, disabling for now
 	-- [210455] = { spellId = 438606, name = "Draenic Hologem" },
