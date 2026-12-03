@@ -38,6 +38,7 @@ AllHearthToyIndex.Locales.ptBR = {
 	[281136] = { spellId = 1310234, name = "Pedra de Regresso Colmeinata" },
 	[281615] = { spellId = 1311934, name = "Pedra de Regresso do Criassombras" },
 	[265100] = { spellId = 1273401, name = "Pedra de Regresso do Guarda-núcleo"},
+	[288912] = { spellId = 1310840, name = "Pedra de Regresso Amaldiçoada pela Madeira"},
 
 	-- got a bug report that this HS gets stuck if character os not Draenei, disabling for now
 	-- [210455] = { spellId = 438606, name = "Draenic Hologem" },

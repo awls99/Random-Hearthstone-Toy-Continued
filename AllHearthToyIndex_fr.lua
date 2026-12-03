@@ -37,4 +37,5 @@ AllHearthToyIndex.Locales.frFR = {
   [281136] = { spellId = 1310234, name = "Pierre de foyer essaimante"},
   [281615] = { spellId = 1311934, name = "Pierre de foyer de tissombre"},
   [265100] = { spellId = 1273401, name = "Pierre de foyer de garde-cœur"},
+  [288912] = { spellId = 1310840, name = "Pierre de foyer maudite des forêts"},
 }

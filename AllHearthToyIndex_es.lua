@@ -37,4 +37,5 @@ AllHearthToyIndex.Locales.esES = {
 	[281136] = { spellId = 1310234, name = "Piedra de hogar de la colmena"},
 	[281615] = { spellId = 1311934, name = "Piedra de hogar de tejesombras"},
 	[265100] = { spellId = 1273401, name = "Piedra de hogar de celador del núcleo"},
+	[288912] = { spellId = 1310840, name = "Piedra de hogar de madera maldita"},
 }
