@@ -37,6 +37,7 @@ AllHearthToyIndex.Locales.zhCN = {
 	[281136] = { spellId = 1310234, name = "虫巢之裔炉石"},
 	[281615] = { spellId = 1311934, name = "织影者的炉石"},
 	[265100] = { spellId = 1273401, name = "核心守卫的炉石"},
+	[288912] = { spellId = 1310840, name = "木咒炉石"},
 -- got a bug report that this HS gets stuck if character os not Draenei, disabling for now
 -- AllHearthToyIndex[210455] = { spellId = 438606, name = "德莱尼全息宝石"}
 }
